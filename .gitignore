@@ -1,0 +1,3 @@
+# คีย์ API ของแต่ละเครื่อง ห้าม commit
+config.js
+.env

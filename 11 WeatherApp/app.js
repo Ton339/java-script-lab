@@ -49,7 +49,7 @@ function formatUnixTimeWithOffset(unixTime, timezoneOffsetSeconds) {
 async function getTimeFromTimeZoneDB(lat, lon) {
     try {
         // ======================== timezonedb.com Api key  https://timezonedb.com/account========================
-        const apikey = "O3YUL7GR2OU3"
+        const apikey = window.APP_CONFIG.TIMEZONEDB_API_KEY
         // สร้าง URL ด้วยพิกัดเมืองและ API Key
         const apiUrl = `https://api.timezonedb.com/v2.1/get-time-zone?key=${apikey}&format=json&by=position&lat=${lat}&lng=${lon}`;
 
@@ -78,7 +78,7 @@ async function getWeatherData(city) {
         const params = new URLSearchParams({
             units: "metric",
             // ======================== openweathermap.org Api key https://home.openweathermap.org/api_keys========================
-            appid: "5adcbda35f3a415896504e3f1060a63b",
+            appid: window.APP_CONFIG.OPENWEATHER_API_KEY,
             q: city
         });
 
